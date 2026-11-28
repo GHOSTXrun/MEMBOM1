@@ -61,7 +61,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px dotted
   flex: none;
   width: 18px;
   height: 18px;
-  background: #111 url('../zats.png') center / cover no-repeat;
+  background: #111 url('../membom.png') center / cover no-repeat;
   border: 1px solid #e5e5e3;
   box-shadow: 1px 1px #232728;
 }
@@ -225,3 +225,19 @@ table.tb tbody tr:nth-child(2n) td { background: #e2e4e1; }
   .band-note { overflow: visible; }
   .code { font-size: 10px; }
 }
+
+/* MEMBOM brand palette */
+:root{--membom-lime:#d8f763;--membom-black:#10110f}
+html,body{background:var(--membom-lime);color:var(--membom-black)}
+a,a:visited,a:hover,.t-title,.t-page,.t-read,.t-read.up,.t-read.down,.ink2,.ink3,table.tb th,.caption{color:var(--membom-black)}
+.hdr,.side{background:var(--membom-black);color:var(--membom-lime);border-color:var(--membom-black)}
+:is(.hdr,.side) :is(a,a:visited,a:hover,.t-title,.t-page,.t-read,.t-read.up,.t-read.down,.ink2,.ink3,.sep,th,.caption){color:var(--membom-lime)}
+.hdr-nav a.active,.side-sec{border-color:var(--membom-lime);text-decoration-color:var(--membom-lime)}
+.square{background:var(--membom-black);border-color:var(--membom-black)}
+.devbtn,.devov,.devov button,.devov input,.code{background:var(--membom-lime);color:var(--membom-black);border-color:var(--membom-black)}
+table.tb tbody tr:nth-child(2n) td{background:rgb(16 17 15 / 7%)}
+.side table.tb tbody tr:nth-child(2n) td{background:rgb(216 247 99 / 10%)}
+table.tb :is(td,th){border-color:currentColor}
+*{scrollbar-color:var(--membom-black) var(--membom-lime)}
+::-webkit-scrollbar,::-webkit-scrollbar-track{background:var(--membom-lime)}
+::-webkit-scrollbar-thumb{background:var(--membom-black)}
