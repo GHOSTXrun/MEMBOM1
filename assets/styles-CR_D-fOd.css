@@ -61,7 +61,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px dotted
   flex: none;
   width: 18px;
   height: 18px;
-  background: #111 url('/zats.png') center / cover no-repeat;
+  background: #111 url('../zats.png') center / cover no-repeat;
   border: 1px solid #e5e5e3;
   box-shadow: 1px 1px #232728;
 }
